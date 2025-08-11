@@ -1,5 +1,3 @@
-# Integrations
-
 ### Open Computers 2: Reimagined
  - Project Red
  - All mods inventory functions
