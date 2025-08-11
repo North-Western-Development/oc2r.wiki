@@ -1,5 +1,3 @@
-# Future planned parts
-
 ### 1.20.1-2.8.x
 
  - Package manager
