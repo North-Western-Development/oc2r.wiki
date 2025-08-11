@@ -1,12 +1,12 @@
 # Integrations
 
-## Open Computers 2: Reimagined
+### Open Computers 2: Reimagined
  - Project Red
  - All mods inventory functions
 
-## Just Stargate Mod
+### Just Stargate Mod
  - Stargates
 
-## Nuclearcraft: Neoteric
+### Nuclearcraft: Neoteric
  - Fission Reactor
  - Turbine Reactor
