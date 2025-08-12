@@ -1,10 +1,13 @@
-### 1.20.1-2.8.x
+### Currently working on
+
+ - Async - 2.2.0
+ - Minux - 2.0.1
+ - True Color - 2.0.0
+ - ProjectRed Support - 1.1.0
+
+### Currently working on
 
  - Package manager
-
-### 1.20.1-3.x.x
-
- - Async
 
 ### Unknown Timeline
 
